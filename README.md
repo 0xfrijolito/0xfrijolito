@@ -1,11 +1,19 @@
-## Hi there 👋
+## Hola visitante
 
-Un poco de lo mismo que ya aparece en mi perfil, soy Jose Ramirez, me gustan las matematicas en particular los grupo de homotopía y el algebra, no soy bueno pero gasto mucho tiempo en esto. Tengo un BcS en astrofisica aunque parece que mas bien soy un tecnico en astronomia sea lo que sea eso, asi que lo unico relacionado que hago en esa area es aplicar metodos modernos de ML y estadistica a dataset astronomicos inspirados en investigadorxs que hacen lo mismo en otros tipos de objetos o con metodologias antiguas, la interpretacion de lo que significa los resultados para estas rocas espaciales las puede hacer otra persona mas interesada y competente en el tema, si eres una de esas personas porfavor escribeme estoy interesado en escuchar lo que tengas que decir.
+Un poco de lo mismo que ya aparece en mi perfil: soy José Ramírez, me gustan las matemáticas, en particular los grupos de homotopía y el álgebra; no soy bueno, pero gasto mucho tiempo en esto. Tengo un BSc en astrofísica, aunque parece que más bien soy un técnico en astronomía, sea lo que sea eso, así que lo único relacionado que hago en esa área es aplicar métodos modernos de ML y estadística a datasets astronómicos inspirados en investigadorxs que hacen lo mismo en otros tipos de objetos o con metodologías antiguas; en particular, me interesan las metodologías de análisis que no son el estándar o son poco representadas y utilizadas. La interpretación de lo que significan los resultados para estas rocas espaciales la puede hacer otra persona más interesada y competente en el tema.
 
-Antes de estudiar en la universidad me gustaba la programacion competitiva y los CTF, mi especializacion en CTFs era el reverse engineer, business logics y algo de criptografia. Llegue a tener un buen nivel y participar en equipos con gente muy talentosa pero la comunidad de ciberseguridad en espanol nunca fue muy grande en ese momento, ojala ahora esto sea diferente. Al igual que antes si te interesa la ciber seguridad y te gusta hablar de esos temas escribeme o hablame en mis redes que se encuentran vinculadas a esta cuenta.
+Dentro de mis pipelines de investigación, en la aplicación de modelos ML y estadística a datasets astronómicos, se utilizan muchos agentes de IA para escribir los snippets de código que terminan en mis notebooks, junto a la comparación de mis resultados con la literatura científica gracias a arXiv API y diferentes métodos de scraping de journals científicos.
+
+Mi verdadera contribución en esta área es leer constantemente diferentes investigaciones y hacerme preguntas que ojalá tengan una forma de ser abordadas interesante, más que un resultado concreto.
+
+Por esta misma razón creo no solo en el Open Source, sino también fuertemente en el Open Science, por lo que intento que cada una de mis investigaciones incluya un documento extra donde se explique cada paso, cada test estadístico, qué significa su resultado, por qué es válido o no, si los resultados son los esperados por la hipótesis, etc.
+
+Antes de estudiar en la universidad me gustaba la programación competitiva y los CTF; mi especialización en CTFs era el reverse engineering, business logic y algo de criptografía. Llegué a tener un buen nivel y a participar en equipos con gente muy talentosa, pero la comunidad de ciberseguridad en español nunca fue muy grande en ese momento; ojalá ahora esto sea diferente.
+
+Si cualquiera de estos temas te interesa, astronomía o matemáticas, uso de agentes para investigación y, en particular, la ciberseguridad, por favor escríbeme; estoy muy interesado en compartir ideas sobre estos temas.
 
 **Contacto**
 - Instagram: frijolito_ttt
 - Correo: joramirez2020@udec.cl
 
-“I think teeth are the first reminder of mortality. I think that’s where it begins to hit ya. Cus they don’t come back and that’s it.” - Terry A. David
+“I think teeth are the first reminder of mortality. I think that’s where it begins to hit ya. Cus they don’t come back and that’s it.” - Terry A. Davis
